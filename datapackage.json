@@ -1,0 +1,961 @@
+{
+  "name": "seo-statistics-and-prices",
+  "title": "SEO statistics and prices",
+  "homepage": "https://seoindia.co/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "SEOIndia",
+      "path": "https://seoindia.co/",
+      "role": "author"
+    }
+  ],
+  "resources": [
+    {
+      "name": "local-business-websites-by-country-2026-12-19",
+      "path": "data/local-business-website-statistics/local-business-websites-by-country-2026-12-19.csv",
+      "title": "Local business websites in 37 cities and 11 countries, December 2026",
+      "description": "Totals by country, by city and by type of business for 2,600 local business web addresses drawn at random from OpenStreetMap in 37 cities and 11 countries: share of dead addresses, and the share of home pages missing a city name, description, main heading, tap-to-call link, map link, schema markup and other basics.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1510,
+      "hash": "sha256:79fe94de547d7c0f2d6ee2a132e08957104a66d3500f62b992ce23cf3c1b61a0",
+      "sources": [
+        {
+          "title": "Local business websites in 37 cities and 11 countries, December 2026",
+          "path": "https://seoindia.co/local-business-website-statistics/"
+        }
+      ],
+      "rows": 12,
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "addresses_listed",
+            "type": "integer"
+          },
+          {
+            "name": "home_pages_opened",
+            "type": "integer"
+          },
+          {
+            "name": "address_dead_pct_of_listed",
+            "type": "number"
+          },
+          {
+            "name": "title_without_city_pct",
+            "type": "number"
+          },
+          {
+            "name": "city_not_on_home_page_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_meta_description_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_h1_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_tel_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_whatsapp_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_maps_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_local_business_schema_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_https_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_mobile_viewport_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_tag_pct",
+            "type": "number"
+          },
+          {
+            "name": "hreflang_pct",
+            "type": "number"
+          },
+          {
+            "name": "pass_all_six_pct",
+            "type": "number"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "local-business-websites-by-city-2026-12-19",
+      "path": "data/local-business-website-statistics/local-business-websites-by-city-2026-12-19.csv",
+      "title": "Local business websites in 37 cities and 11 countries, December 2026",
+      "description": "Totals by country, by city and by type of business for 2,600 local business web addresses drawn at random from OpenStreetMap in 37 cities and 11 countries: share of dead addresses, and the share of home pages missing a city name, description, main heading, tap-to-call link, map link, schema markup and other basics.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 4181,
+      "hash": "sha256:589b7beffbd81e7e8fe4c4e78b08b67872e1464b9ca80ad6119d3271bea46d11",
+      "sources": [
+        {
+          "title": "Local business websites in 37 cities and 11 countries, December 2026",
+          "path": "https://seoindia.co/local-business-website-statistics/"
+        }
+      ],
+      "rows": 37,
+      "schema": {
+        "fields": [
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "addresses_listed",
+            "type": "integer"
+          },
+          {
+            "name": "home_pages_opened",
+            "type": "integer"
+          },
+          {
+            "name": "address_dead_pct_of_listed",
+            "type": "number"
+          },
+          {
+            "name": "title_without_city_pct",
+            "type": "number"
+          },
+          {
+            "name": "city_not_on_home_page_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_meta_description_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_h1_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_tel_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_whatsapp_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_maps_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_local_business_schema_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_https_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_mobile_viewport_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_tag_pct",
+            "type": "number"
+          },
+          {
+            "name": "hreflang_pct",
+            "type": "number"
+          },
+          {
+            "name": "pass_all_six_pct",
+            "type": "number"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "local-business-websites-by-type-2026-12-19",
+      "path": "data/local-business-website-statistics/local-business-websites-by-type-2026-12-19.csv",
+      "title": "Local business websites in 37 cities and 11 countries, December 2026",
+      "description": "Totals by country, by city and by type of business for 2,600 local business web addresses drawn at random from OpenStreetMap in 37 cities and 11 countries: share of dead addresses, and the share of home pages missing a city name, description, main heading, tap-to-call link, map link, schema markup and other basics.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1077,
+      "hash": "sha256:ee425fa805b1e2d7e6f2e1f82dd6c019b898533fe4b4d3436f893866444d889a",
+      "sources": [
+        {
+          "title": "Local business websites in 37 cities and 11 countries, December 2026",
+          "path": "https://seoindia.co/local-business-website-statistics/"
+        }
+      ],
+      "rows": 7,
+      "schema": {
+        "fields": [
+          {
+            "name": "type_of_business",
+            "type": "string"
+          },
+          {
+            "name": "addresses_listed",
+            "type": "integer"
+          },
+          {
+            "name": "home_pages_opened",
+            "type": "integer"
+          },
+          {
+            "name": "address_dead_pct_of_listed",
+            "type": "number"
+          },
+          {
+            "name": "title_without_city_pct",
+            "type": "number"
+          },
+          {
+            "name": "city_not_on_home_page_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_meta_description_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_h1_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_tel_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_whatsapp_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_maps_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_local_business_schema_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_https_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_mobile_viewport_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_tag_pct",
+            "type": "number"
+          },
+          {
+            "name": "hreflang_pct",
+            "type": "number"
+          },
+          {
+            "name": "pass_all_six_pct",
+            "type": "number"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "local-business-websites-india-by-city-2026-12-18-corrected",
+      "path": "data/local-business-website-statistics-india/local-business-websites-india-by-city-2026-12-18-corrected.csv",
+      "title": "Local business websites in 13 Indian cities, December 2026",
+      "description": "Totals by city and by type of business for 1,950 local business web addresses, 150 drawn at random in each of 13 Indian cities from OpenStreetMap: share of dead addresses, and the share of home pages missing a city name, description, tap-to-call link, WhatsApp link, map link, schema markup and other basics.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1973,
+      "hash": "sha256:2c9aef624ecd6551a11cb7a16de187b353d06de15b6db4dac5ac96f07559918a",
+      "sources": [
+        {
+          "title": "Local business websites in 13 Indian cities, December 2026",
+          "path": "https://seoindia.co/local-business-website-statistics-india/"
+        }
+      ],
+      "rows": 14,
+      "schema": {
+        "fields": [
+          {
+            "name": "city",
+            "type": "string"
+          },
+          {
+            "name": "addresses_listed",
+            "type": "integer"
+          },
+          {
+            "name": "home_pages_opened",
+            "type": "integer"
+          },
+          {
+            "name": "address_dead_pct_of_listed",
+            "type": "number"
+          },
+          {
+            "name": "title_without_city_pct",
+            "type": "number"
+          },
+          {
+            "name": "city_not_on_home_page_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_meta_description_pct",
+            "type": "number"
+          },
+          {
+            "name": "title_missing_or_generic_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_h1_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_tel_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_whatsapp_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_maps_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_address_with_pin_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_local_business_schema_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_structured_data_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_https_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_mobile_viewport_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_tag_pct",
+            "type": "number"
+          },
+          {
+            "name": "pass_all_six_pct",
+            "type": "number"
+          },
+          {
+            "name": "fail_four_basics_pct",
+            "type": "number"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "local-business-websites-india-by-type-2026-12-18-corrected",
+      "path": "data/local-business-website-statistics-india/local-business-websites-india-by-type-2026-12-18-corrected.csv",
+      "title": "Local business websites in 13 Indian cities, December 2026",
+      "description": "Totals by city and by type of business for 1,950 local business web addresses, 150 drawn at random in each of 13 Indian cities from OpenStreetMap: share of dead addresses, and the share of home pages missing a city name, description, tap-to-call link, WhatsApp link, map link, schema markup and other basics.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1117,
+      "hash": "sha256:947cbd990168fd93dd91b25e641e05d6505b0ddec246a34c99d91cab152189a5",
+      "sources": [
+        {
+          "title": "Local business websites in 13 Indian cities, December 2026",
+          "path": "https://seoindia.co/local-business-website-statistics-india/"
+        }
+      ],
+      "rows": 7,
+      "schema": {
+        "fields": [
+          {
+            "name": "type_of_business",
+            "type": "string"
+          },
+          {
+            "name": "home_pages_opened",
+            "type": "integer"
+          },
+          {
+            "name": "title_without_city_pct",
+            "type": "number"
+          },
+          {
+            "name": "city_not_on_home_page_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_meta_description_pct",
+            "type": "number"
+          },
+          {
+            "name": "title_missing_or_generic_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_h1_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_tel_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_whatsapp_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_maps_link_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_address_with_pin_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_local_business_schema_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_structured_data_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_https_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_mobile_viewport_pct",
+            "type": "number"
+          },
+          {
+            "name": "no_google_tag_pct",
+            "type": "number"
+          },
+          {
+            "name": "pass_all_six_pct",
+            "type": "number"
+          },
+          {
+            "name": "fail_four_basics_pct",
+            "type": "number"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ai-crawlers-robots-txt-by-crawler-2026-12-19",
+      "path": "data/ai-crawlers-robots-txt-statistics/ai-crawlers-robots-txt-by-crawler-2026-12-19.csv",
+      "title": "AI crawlers in the robots.txt files of 6,029 companies in ten countries, December 2026",
+      "description": "Totals by crawler, by country and by type of company: how many robots.txt files shut a crawler out of the whole website and how many name it, for 15 crawlers of OpenAI, Anthropic, Google, Apple, Meta, Amazon, ByteDance, Common Crawl, Perplexity and Microsoft.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1281,
+      "hash": "sha256:c7427d15385530589566975e98e743f466ef760fde7292a905aba06943c8bf3f",
+      "sources": [
+        {
+          "title": "AI crawlers in the robots.txt files of 6,029 companies in ten countries, December 2026",
+          "path": "https://seoindia.co/ai-crawlers-robots-txt-statistics/"
+        }
+      ],
+      "rows": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "crawler",
+            "type": "string"
+          },
+          {
+            "name": "operator",
+            "type": "string"
+          },
+          {
+            "name": "purpose",
+            "type": "string"
+          },
+          {
+            "name": "robots_txt_files",
+            "type": "integer"
+          },
+          {
+            "name": "shut_out",
+            "type": "integer"
+          },
+          {
+            "name": "shut_out_pct",
+            "type": "number"
+          },
+          {
+            "name": "named",
+            "type": "integer"
+          },
+          {
+            "name": "named_pct",
+            "type": "number"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ai-crawlers-robots-txt-by-country-2026-12-19",
+      "path": "data/ai-crawlers-robots-txt-statistics/ai-crawlers-robots-txt-by-country-2026-12-19.csv",
+      "title": "AI crawlers in the robots.txt files of 6,029 companies in ten countries, December 2026",
+      "description": "Totals by crawler, by country and by type of company: how many robots.txt files shut a crawler out of the whole website and how many name it, for 15 crawlers of OpenAI, Anthropic, Google, Apple, Meta, Amazon, ByteDance, Common Crawl, Perplexity and Microsoft.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 734,
+      "hash": "sha256:5b76b189324604cdf9f89cb3db050167287e2588a2eba95fa2c5ef1d59358990",
+      "sources": [
+        {
+          "title": "AI crawlers in the robots.txt files of 6,029 companies in ten countries, December 2026",
+          "path": "https://seoindia.co/ai-crawlers-robots-txt-statistics/"
+        }
+      ],
+      "rows": 11,
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "robots_txt_files",
+            "type": "integer"
+          },
+          {
+            "name": "shut_out_an_ai_crawler",
+            "type": "integer"
+          },
+          {
+            "name": "shut_out_an_ai_crawler_pct",
+            "type": "number"
+          },
+          {
+            "name": "shut_out_an_ai_search_crawler",
+            "type": "integer"
+          },
+          {
+            "name": "shut_out_an_ai_search_crawler_pct",
+            "type": "number"
+          },
+          {
+            "name": "name_an_ai_crawler",
+            "type": "integer"
+          },
+          {
+            "name": "name_an_ai_crawler_pct",
+            "type": "number"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ai-crawlers-robots-txt-by-type-2026-12-19",
+      "path": "data/ai-crawlers-robots-txt-statistics/ai-crawlers-robots-txt-by-type-2026-12-19.csv",
+      "title": "AI crawlers in the robots.txt files of 6,029 companies in ten countries, December 2026",
+      "description": "Totals by crawler, by country and by type of company: how many robots.txt files shut a crawler out of the whole website and how many name it, for 15 crawlers of OpenAI, Anthropic, Google, Apple, Meta, Amazon, ByteDance, Common Crawl, Perplexity and Microsoft.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 564,
+      "hash": "sha256:d6ce0fa0cc1062c6a7ee3d6c8d9ce67ff959d317bba32940138367a3b7368ea7",
+      "sources": [
+        {
+          "title": "AI crawlers in the robots.txt files of 6,029 companies in ten countries, December 2026",
+          "path": "https://seoindia.co/ai-crawlers-robots-txt-statistics/"
+        }
+      ],
+      "rows": 7,
+      "schema": {
+        "fields": [
+          {
+            "name": "type_of_company",
+            "type": "string"
+          },
+          {
+            "name": "robots_txt_files",
+            "type": "integer"
+          },
+          {
+            "name": "shut_out_an_ai_crawler",
+            "type": "integer"
+          },
+          {
+            "name": "shut_out_an_ai_crawler_pct",
+            "type": "number"
+          },
+          {
+            "name": "shut_out_an_ai_search_crawler",
+            "type": "integer"
+          },
+          {
+            "name": "shut_out_an_ai_search_crawler_pct",
+            "type": "number"
+          },
+          {
+            "name": "name_an_ai_crawler",
+            "type": "integer"
+          },
+          {
+            "name": "name_an_ai_crawler_pct",
+            "type": "number"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "seo-prices-by-country-2026-12-19-corrected-2",
+      "path": "data/seo-cost-by-country/seo-prices-by-country-2026-12-19-corrected-2.csv",
+      "title": "SEO prices by country: 128 published price lists, December 2026",
+      "description": "One row per agency for 128 SEO agencies in 18 countries that print monthly prices: country, city, lowest and largest listed plan, currency, tax, minimum term and whether AI search is part of the plans.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 20016,
+      "hash": "sha256:5c51a48ba7132a50b1619f348fdafa1390f89c5eebf995e2a85c5a5a3cb2a1cd",
+      "sources": [
+        {
+          "title": "SEO prices by country: 128 published price lists, December 2026",
+          "path": "https://seoindia.co/seo-cost-by-country/"
+        }
+      ],
+      "rows": 128,
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string"
+          },
+          {
+            "name": "country",
+            "type": "string"
+          },
+          {
+            "name": "based_in",
+            "type": "string"
+          },
+          {
+            "name": "source_page",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "lowest_monthly_price",
+            "type": "number"
+          },
+          {
+            "name": "largest_listed_monthly_price",
+            "type": "number"
+          },
+          {
+            "name": "price_is_from",
+            "type": "string"
+          },
+          {
+            "name": "kind_of_plan",
+            "type": "string"
+          },
+          {
+            "name": "tax",
+            "type": "string"
+          },
+          {
+            "name": "minimum_term",
+            "type": "string"
+          },
+          {
+            "name": "ai_search_in_plans",
+            "type": "string"
+          },
+          {
+            "name": "counted_in_typical_price",
+            "type": "string"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "seo-prices-by-industry-2026-12-19",
+      "path": "data/seo-cost-by-industry/seo-prices-by-industry-2026-12-19.csv",
+      "title": "Monthly SEO prices by industry, December 2026",
+      "description": "220 monthly starting prices that 157 SEO agencies print for one of 19 industries: agency, place, source page, currency, lowest monthly price, the same in US dollars, and the contract where it was noted.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 32667,
+      "hash": "sha256:bde27106eaeb4ed1efa92eaaeb26aea78a9c6b0e1a3aeb899592be60d56c0991",
+      "sources": [
+        {
+          "title": "Monthly SEO prices by industry, December 2026",
+          "path": "https://seoindia.co/seo-cost-by-industry/"
+        }
+      ],
+      "rows": 220,
+      "schema": {
+        "fields": [
+          {
+            "name": "industry",
+            "type": "string"
+          },
+          {
+            "name": "agency",
+            "type": "string"
+          },
+          {
+            "name": "place",
+            "type": "string"
+          },
+          {
+            "name": "source_page",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "lowest_monthly_price",
+            "type": "number"
+          },
+          {
+            "name": "in_us_dollars",
+            "type": "number"
+          },
+          {
+            "name": "contract",
+            "type": "string"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "seo-prices-india-2026-12-18-corrected",
+      "path": "data/seo-cost-in-india/seo-prices-india-2026-12-18-corrected.csv",
+      "title": "SEO prices in India: 58 published price lists, December 2026",
+      "description": "One row per company for 58 SEO companies in India that publish monthly prices: lowest and largest listed plan, number of plans, keywords in the first plan, GST and commitment. 53 price in rupees and 5 in US dollars.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8036,
+      "hash": "sha256:b006f9d23a8fc425ec90c3981308132295b761c2c4c27070e27fb0a0d432c830",
+      "sources": [
+        {
+          "title": "SEO prices in India: 58 published price lists, December 2026",
+          "path": "https://seoindia.co/seo-cost-in-india/"
+        }
+      ],
+      "rows": 58,
+      "schema": {
+        "fields": [
+          {
+            "name": "company",
+            "type": "string"
+          },
+          {
+            "name": "website",
+            "type": "string"
+          },
+          {
+            "name": "source_page",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "lowest_monthly_price",
+            "type": "integer"
+          },
+          {
+            "name": "largest_listed_monthly_price",
+            "type": "integer"
+          },
+          {
+            "name": "plans_listed",
+            "type": "integer"
+          },
+          {
+            "name": "keywords_in_first_plan",
+            "type": "string"
+          },
+          {
+            "name": "gst",
+            "type": "string"
+          },
+          {
+            "name": "commitment",
+            "type": "string"
+          },
+          {
+            "name": "date_read",
+            "type": "date"
+          }
+        ]
+      }
+    },
+    {
+      "name": "best-website-builder-for-seo-data",
+      "path": "data/best-website-builder-for-seo/best-website-builder-for-seo-data.csv",
+      "title": "Website builders and SEO basics, December 2026",
+      "description": "Counts and shares for 5,589 home pages of business websites on seven website builders: words, title length, missing description, missing H1, hidden from search, missing canonical link, structured data, pictures without alt, and the share that passes Core Web Vitals on phones.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 608,
+      "hash": "sha256:1e078b3d3934215d1a17d3f3ad63ab486286f00503c6a8101b4eac9372ee4c85",
+      "sources": [
+        {
+          "title": "Website builders and SEO basics, December 2026",
+          "path": "https://seoindia.co/best-website-builder-for-seo/"
+        }
+      ],
+      "rows": 7,
+      "schema": {
+        "fields": [
+          {
+            "name": "Builder",
+            "type": "string"
+          },
+          {
+            "name": "Sites read",
+            "type": "integer"
+          },
+          {
+            "name": "Median words",
+            "type": "integer"
+          },
+          {
+            "name": "Median title length",
+            "type": "integer"
+          },
+          {
+            "name": "Median HTML size (KB)",
+            "type": "integer"
+          },
+          {
+            "name": "No meta description %",
+            "type": "integer"
+          },
+          {
+            "name": "No H1 with words %",
+            "type": "integer"
+          },
+          {
+            "name": "Several H1 %",
+            "type": "integer"
+          },
+          {
+            "name": "Hidden from search %",
+            "type": "number"
+          },
+          {
+            "name": "No canonical link %",
+            "type": "integer"
+          },
+          {
+            "name": "Structured data %",
+            "type": "integer"
+          },
+          {
+            "name": "Half or more pictures without alt %",
+            "type": "integer"
+          },
+          {
+            "name": "Pass Core Web Vitals on phones % (HTTP Archive, Nov 2026)",
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ]
+}

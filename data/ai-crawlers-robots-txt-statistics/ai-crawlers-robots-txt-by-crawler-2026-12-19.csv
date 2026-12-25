@@ -1,0 +1,16 @@
+crawler,operator,purpose,robots_txt_files,shut_out,shut_out_pct,named,named_pct,date_read
+Bytespider,ByteDance,no official page found,6029,354,5.9,710,11.8,2026-12-19
+CCBot,Common Crawl,open archive of the web that anyone can use,6029,330,5.5,838,13.9,2026-12-19
+GPTBot,OpenAI,training,6029,312,5.2,1017,16.9,2026-12-19
+Amazonbot,Amazon,"products, may be used for training",6029,310,5.1,743,12.3,2026-12-19
+meta-externalagent,Meta,training and products,6029,307,5.1,754,12.5,2026-12-19
+ClaudeBot,Anthropic,training,6029,298,4.9,983,16.3,2026-12-19
+Google-Extended,Google,"switch for Gemini: training, and answers outside Google Search",6029,292,4.8,953,15.8,2026-12-19
+Applebot-Extended,Apple,"switch for training, no crawler of its own",6029,289,4.8,820,13.6,2026-12-19
+anthropic-ai,not documented,a name Anthropic's page does not list,6029,267,4.4,728,12.1,2026-12-19
+PerplexityBot,Perplexity,Perplexity search,6029,58,1.0,515,8.5,2026-12-19
+OAI-SearchBot,OpenAI,ChatGPT search,6029,49,0.8,446,7.4,2026-12-19
+Claude-SearchBot,Anthropic,Claude search,6029,48,0.8,253,4.2,2026-12-19
+ChatGPT-User,OpenAI,opens a page for a user,6029,64,1.1,458,7.6,2026-12-19
+Bingbot,Microsoft,Bing search,6029,47,0.8,277,4.6,2026-12-19
+Googlebot,Google,Google Search,6029,37,0.6,298,4.9,2026-12-19

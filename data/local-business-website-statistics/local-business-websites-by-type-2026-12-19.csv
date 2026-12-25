@@ -1,0 +1,8 @@
+type_of_business,addresses_listed,home_pages_opened,address_dead_pct_of_listed,title_without_city_pct,city_not_on_home_page_pct,no_meta_description_pct,no_h1_pct,no_tel_link_pct,no_whatsapp_link_pct,no_google_maps_link_pct,no_local_business_schema_pct,no_https_pct,no_mobile_viewport_pct,no_google_tag_pct,hreflang_pct,pass_all_six_pct,date_read
+Law firms,149,124,2.7,62.1,14.5,23.4,20.2,27.4,92.7,61.3,66.1,1.6,1.6,35.5,12.9,16.1,2026-12-19
+Hotels,315,224,8.3,41.1,17.9,21.0,19.6,46.4,91.5,54.5,67.4,2.2,4.5,38.4,30.4,15.6,2026-12-19
+"Dentists, doctors and clinics",606,474,5.3,57.8,16.0,24.5,23.8,36.9,87.8,50.6,68.4,2.1,2.3,41.4,11.2,14.6,2026-12-19
+Trades and garages,510,401,5.9,56.1,23.4,23.7,27.2,47.4,87.3,59.4,71.3,3.5,4.7,47.1,12.5,14.2,2026-12-19
+Estate agents,182,131,4.4,63.4,20.6,28.2,23.7,38.9,92.4,63.4,75.6,2.3,4.6,33.6,7.6,9.2,2026-12-19
+Other professional offices,710,575,4.8,83.0,39.7,24.7,27.0,59.3,89.6,78.3,83.1,2.4,4.2,39.0,19.1,4.9,2026-12-19
+Accountants and finance,128,102,2.3,74.5,33.3,23.5,22.5,53.9,94.1,68.6,87.3,1.0,5.9,48.0,11.8,3.9,2026-12-19

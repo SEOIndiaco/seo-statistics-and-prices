@@ -1,0 +1,129 @@
+company,country,based_in,source_page,currency,lowest_monthly_price,largest_listed_monthly_price,price_is_from,kind_of_plan,tax,minimum_term,ai_search_in_plans,counted_in_typical_price,date_read
+"Portland Peak SEO","United States","Lake Oswego, OR","https://portlandpeakseo.com/pricing/",USD,450,2500,no,"SEO","not stated","none, monthly",yes,yes,2026-12-19
+"Kansas City Web Design Pros","United States","Olathe, KS","https://kansascitywebdesignpros.com/seo/",USD,499,1999,yes,"SEO","not stated","none, monthly",yes,yes,2026-12-19
+"Digital Guider","United States","Sheridan, WY","https://digitalguider.com/pricing/seo-pricing/",USD,500,1800,no,"SEO","not stated","not stated",yes,yes,2026-12-19
+"Clockwork Web Design","United States","Alpharetta, GA","https://clockworkwd.com/atlanta-seo-company/",USD,749,2199,no,"SEO","not stated","not stated",yes,yes,2026-12-19
+"SEOteric","United States","Watkinsville, GA","https://www.seoteric.com/dallas-digital-marketing/dallas-seo/",USD,750,5000,yes,"SEO","not stated","not stated",no,yes,2026-12-19
+"SEO Gone Wild","United States","Bigfork, MT","https://seogonewild.com/pages/service-areas",USD,750,,yes,"local SEO","not stated","not stated",no,yes,2026-12-19
+"eSEOspace","United States","Roseville, CA","https://eseospace.com/pricing",USD,750,4000,no,"SEO","not stated","no long contract",yes,yes,2026-12-19
+"1Digital Agency","United States","Miami, FL","https://www.1digitalagency.com/ecommerce-seo-packages/",USD,899,5999,no,"ecommerce SEO","not stated","6 months",yes,yes,2026-12-19
+"SiteWired Web Solutions","United States","Denver, CO","https://www.sitewired.com/denver-seo-company",USD,999,2250,yes,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"Firestarter SEO","United States","Denver, CO","https://www.firestarterseo.com/seo-monthly-packages/",USD,1500,3500,no,"SEO","not stated","12 months",no,yes,2026-12-19
+"Digitaleer","United States","Phoenix, AZ","https://www.digitaleer.com/pricing-seo/",USD,1500,5000,no,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"FWD Lawyer Marketing","United States","Glen Ellyn, IL","https://fwd-lawyermarketing.com/pricing/",USD,1995,4795,yes,"one trade only","not stated","not stated",yes,yes,2026-12-19
+"OuterBox","United States","Akron, OH","https://www.outerboxdesign.com/digital-marketing-services/seo/packages/",USD,2000,,yes,"SEO","not stated","not stated",yes,yes,2026-12-19
+"Boulder SEO Marketing","United States","Boulder, CO","https://boulderseomarketing.com/seo-pricing-and-packages/",USD,2000,4000,no,"local SEO","not stated","no long contract, 6 months advised",yes,yes,2026-12-19
+"SmartSites","United States","Paramus, NJ","https://www.smartsites.com/organic-seo/seo-analysis/",USD,2600,,yes,"SEO","not stated","not stated",yes,yes,2026-12-19
+"Huckleberry Branding","United States","Nashville, TN","https://www.huckleberrybranding.com/services/seo/monthly-seo-packages/",USD,3000,6000,no,"SEO","not stated","none, monthly",yes,yes,2026-12-19
+"Connective Web Design","United States","Houston, TX","https://connectivewebdesign.com/pricing/seo",USD,3090,10390,no,"SEO","not stated","3 months",no,yes,2026-12-19
+"Percepture","United States","New York, NY","https://percepture.com/ai-search-seo-pricing/",USD,3500,10000,yes,"AI search only","not stated","not stated",yes,no,2026-12-19
+"Grow Law","United States","Fort Lauderdale, FL","https://growlaw.co/pricing",USD,3600,6750,yes,"one trade only","not stated","6 months",yes,yes,2026-12-19
+"Victorious","United States","San Francisco, CA","https://victorious.com/",USD,5000,,yes,"SEO","not stated","12 months",yes,yes,2026-12-19
+"Propel Belfast","United Kingdom","Belfast","https://propelbelfast.co.uk/belfast-seo/",GBP,149,499,no,"SEO","not stated","not stated",no,yes,2026-12-19
+"Design for Online","United Kingdom","Bury St Edmunds","https://designforonline.com/seo-agency/seo-pricing-online/",GBP,185,850,no,"SEO","extra","2 months",yes,yes,2026-12-19
+"ProfileTree","United Kingdom","Belfast","https://profiletree.com/seo-pricing-in-northern-ireland/",GBP,500,,yes,"SEO","extra","not stated",yes,yes,2026-12-19
+"Solve","United Kingdom","Newquay","https://solve.co.uk/seo-packages/",GBP,599,9159,yes,"SEO","extra","not stated",no,yes,2026-12-19
+"Breakline","United Kingdom","Guildford","https://www.breaklineagency.com/prices/",GBP,599,1499,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Nautilus Marketing","United Kingdom","London","https://nautilusmarketing.co.uk/london-seo-packages/",GBP,799,2149,no,"SEO","extra","6 months",yes,yes,2026-12-19
+"The Good Marketer","United Kingdom","London","https://thegoodmarketer.co.uk/packages/",GBP,845,4225,no,"marketing by the hour","extra","6 months",no,yes,2026-12-19
+"Whitehat SEO","United Kingdom","London","https://whitehat-seo.co.uk/digital-services-pricing",GBP,950,2500,no,"SEO","extra","3 months",yes,yes,2026-12-19
+"Search Hog","United Kingdom","Newquay","https://searchhog.co.uk/shopify-seo-experts/",GBP,990,,yes,"ecommerce SEO","extra","none, monthly",yes,yes,2026-12-19
+"The SEO Works","United Kingdom","UK, city not shown","https://www.seoworks.co.uk/seo-packages/",GBP,1000,5000,no,"SEO","not stated","not stated",no,yes,2026-12-19
+"Yaser","United Kingdom","London","https://www.yaser.uk/pricing",GBP,1000,5000,no,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"SEO Services Edinburgh","United Kingdom","Edinburgh","https://www.seoserviceedinburgh.co.uk",GBP,1100,1600,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Visionary Marketing","United Kingdom","Newcastle","https://visionary-marketing.co.uk/seo/seo-packages",GBP,1300,2500,no,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"Alkane Marketing","United Kingdom","UK, city not shown","https://alkane.marketing/saas-seo-consultant/",GBP,1350,2700,no,"one trade only","not stated","not stated",no,yes,2026-12-19
+"Brafton UK","United Kingdom","London","https://www.brafton.co.uk/services/seo-packages/",GBP,1500,,yes,"SEO","not stated","not stated",no,yes,2026-12-19
+"Stack Digital","United Kingdom","Stockton-on-Tees","https://stackdigital.co.uk/",GBP,2000,,yes,"SEO","not stated","3 to 6 months",no,yes,2026-12-19
+"Clickworks","Ireland","Dublin","https://clickworks.ie/",EUR,199,849,no,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"Nexora","Ireland","Dublin","https://nexora.ie/monthly-seo-packages-ireland/",EUR,299,899,no,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"Nua","Ireland","Dublin","https://www.nua.ie/seo-packages",EUR,350,750,no,"SEO","extra","6 months",no,yes,2026-12-19
+"SEO Agency Dublin","Ireland","Dublin","https://seoagencydublin.ie/seo-agency-ireland",EUR,400,700,yes,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"Bubblehub","Ireland","Drogheda","https://www.bubblehub.ie/blog/how-much-does-seo-cost",EUR,400,3500,yes,"SEO","extra","not stated",no,yes,2026-12-19
+"IrelandSEOAgency","Ireland","Galway","https://www.irelandseoagency.ie/",EUR,599,2499,no,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"Webjuice","Ireland","Dublin","https://webjuice.ie/seo-dublin/",EUR,1497,2497,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"WebLogic","Ireland","Bray","https://weblogic.ie/seo/",EUR,1500,,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"JB Web Design","Australia","Brisbane","https://jbwebdesign.com.au/seo-packages-in-brisbane/",AUD,200,350,no,"SEO","extra","6 months",no,yes,2026-12-19
+"Sydney SEO Partner","Australia","Sydney","https://www.sydneyseopartner.com.au/pricing/",AUD,299,1999,yes,"SEO","extra","none, monthly, but 3 months asked for",no,yes,2026-12-19
+"Thrive Web","Australia","Gold Coast","https://thriveweb.com.au/what-we-do/seo-gold-coast/",AUD,550,,yes,"SEO","not stated","not stated",yes,yes,2026-12-19
+"Top SEO Sydney","Australia","Sydney","https://www.topseosydney.com.au/seo-packages/",AUD,600,10000,yes,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"WebGlobals","Australia","Sydney","https://webglobals.com.au/seo-packages/",AUD,750,2500,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Sejuce Digital","Australia","Melbourne","https://sejucedigital.com.au/seo-sydney/",AUD,880,2600,no,"SEO","included","none, monthly",no,yes,2026-12-19
+"WME Group","Australia","Melbourne","https://wmegroup.com.au/seo/",AUD,990,2990,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"iOnline","Australia","Gold Coast","https://ionline.com.au/seo/",AUD,1100,2100,no,"SEO","extra","3 months",no,yes,2026-12-19
+"Loudachris Digital Marketing","Australia","Adelaide","https://www.loudachris.com.au/",AUD,1500,4000,no,"SEO","extra","none, monthly",no,yes,2026-12-19
+"Click Click Media","Australia","Sydney","https://clickclickmedia.com.au/seo-agency/",AUD,1500,,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Safari Digital","Australia","Sydney","https://www.safaridigital.com.au/seo-adelaide",AUD,1500,10000,yes,"SEO","extra","none, monthly",no,yes,2026-12-19
+"e-CBD","Australia","Gold Coast","https://www.e-cbd.com.au/seo-packages.html",AUD,1749,5269,no,"SEO","included","not stated",no,yes,2026-12-19
+"AIAD","Australia","Sydney","https://aiad.com.au/seo/prices/",AUD,2000,8000,no,"SEO","extra","none, monthly",no,yes,2026-12-19
+"Searchology","Australia","Adelaide","https://searchology.com.au/seo/pricing/",AUD,2000,,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"StudioHawk","Australia","Melbourne","https://studiohawk.com.au/",AUD,2000,5000,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Spicy Web","Australia","Melbourne","https://spicyweb.com.au/services/search-engine-optimisation/seo-packages",AUD,2200,6600,yes,"SEO","extra","not stated",no,yes,2026-12-19
+"Perth Digital Edge","Australia","Perth","https://perthdigitaledge.com.au/blog/seo-pricing",AUD,2200,,yes,"SEO","not stated","not stated",no,yes,2026-12-19
+"Webtane","New Zealand","Auckland","https://www.webtane.co.nz/local-seo-wellington/",NZD,299,599,yes,"local SEO","extra","none, monthly",yes,yes,2026-12-19
+"Catcher","New Zealand","Wellington","https://www.catcher.co.nz/",NZD,300,,yes,"SEO","included","not stated",no,yes,2026-12-19
+"Adhesion","New Zealand","Auckland","https://www.adhesion.co.nz/services/seo-agency",NZD,500,,yes,"SEO","extra","not stated",no,yes,2026-12-19
+"Digital Neighbour","New Zealand","Auckland, Christchurch","https://www.digitalneighbour.nz/seo/packages/",NZD,500,1500,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"EightySix Digital","New Zealand","Christchurch","https://eightysix.digital/seo/seo-wellington/",NZD,600,750,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Bay Web Co","New Zealand","Mount Maunganui","https://baywebco.nz/how-much-does-seo-cost-in-new-zealand/",NZD,650,1450,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Catalyst Digital","New Zealand","Christchurch","https://www.catalystdigital.co.nz/pricing",NZD,1990,,yes,"SEO","extra","not stated",yes,yes,2026-12-19
+"Media Search Group","United Arab Emirates","Dubai","https://www.mediasearchgroup.com/ae/seo-packages-dubai.php",AED,599,4799,no,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"Blesshost","United Arab Emirates","Abu Dhabi","https://www.blesshost.com/seo",AED,1050,1571,no,"SEO","not stated","not stated",no,yes,2026-12-19
+"Gulf Rank Media","United Arab Emirates","Dubai","https://gulfrankmedia.com/dubai-seo-pricing/",AED,1200,2500,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Drivix","United Arab Emirates","Ras Al Khaimah","https://www.drivix.io/services/seo-packages-dubai",AED,1249,4499,no,"SEO","not stated","3 months",no,yes,2026-12-19
+"Abtach","United Arab Emirates","Dubai","https://www.abtach.ae/search-engine-optimization-in-saudi-arabia",SAR,1500,15000,no,"SEO","not stated","not stated",no,yes,2026-12-19
+"Ali SEO Services","United Arab Emirates","Dubai","https://aliseoservices.com/seo-pricing-dubai/",AED,1500,6500,no,"SEO","not stated","none, monthly",yes,yes,2026-12-19
+"Local SEO Abu Dhabi","United Arab Emirates","Abu Dhabi","https://localseoabudhabi.pages.dev/locations/abu-dhabi",AED,1500,8000,yes,"local SEO","not stated","none, monthly",no,yes,2026-12-19
+"Digittora","United Arab Emirates","Ajman","https://getdigittora.ae/seo-cost-in-dubai/",AED,1500,4500,yes,"SEO","not stated","not stated",no,yes,2026-12-19
+"Hikmah AI Agency","United Arab Emirates","Dubai","https://www.hikmahaiagency.com/",AED,2000,,yes,"SEO","not stated","none, monthly",yes,yes,2026-12-19
+"United SEO","Saudi Arabia","Riyadh","https://unitedseo.sa/our-packages/",SAR,2500,8000,no,"SEO","not stated","12 months",no,yes,2026-12-19
+"Inno Panda","Singapore","Singapore","https://innopanda.com/seo-packages-singapore/",SGD,199.95,399.95,no,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"Webby SG","Singapore","Singapore","https://webby.sg/services/seo/",SGD,500,1000,no,"SEO","not stated","6 months",yes,yes,2026-12-19
+"Verz Design","Singapore","Singapore","https://www.verzdesign.com/seo-package-singapore-2026",SGD,900,3500,yes,"SEO","not stated","6 months",yes,yes,2026-12-19
+"Digitrio","Singapore","Singapore","https://digitrio.com.sg/seo-packages-pricing/",SGD,1000,,yes,"SEO","not stated","6 months",no,yes,2026-12-19
+"SEO Agency Singapore","Singapore","Singapore","http://seoagency-singapore.com/",SGD,1290,4990,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Best Web Design Singapore","Singapore","Singapore","https://bestwebdesign.sg/pricing/seo-packages-singapore",SGD,1500,10000,no,"SEO","not stated","3 months",yes,yes,2026-12-19
+"SEO With Senthil","Singapore","Singapore","https://seowithsenthil.com/seo-packages-singapore/",SGD,1600,4900,no,"SEO","not stated","none, monthly",yes,yes,2026-12-19
+"BestSEO.sg","Singapore","Singapore","https://www.bestseo.sg/services/seo/packages/",SGD,2800,3800,no,"SEO","not stated","6 months",no,yes,2026-12-19
+"Canadian Web Designs","Canada","Toronto","https://canadianwebdesigns.ca/seo-packages",CAD,299,399,no,"SEO","extra","none, monthly",no,yes,2026-12-19
+"Lead Web Studio","Canada","Toronto","https://leadlls.com/seo-optimization/",CAD,300,1000,yes,"local SEO","not stated","none, monthly",yes,yes,2026-12-19
+"ClickSync Marketing","Canada","Calgary","https://www.clicksyncmarketing.ca/pricing/",not stated,499,1999,no,"SEO","not stated","none, monthly",yes,no,2026-12-19
+"North SEO","Canada","Vancouver","https://northseo.ca/store",CAD,500,4000,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Infinite Ideas Web Design","Canada","Calgary","https://infiniteideaswebdesign.com/calgary-seo/",CAD,549,1199,yes,"SEO","not stated","none, monthly",yes,yes,2026-12-19
+"Canada Marketing","Canada","Toronto","https://canadamarketing.ca/seo-services-canada/",CAD,590,2490,no,"SEO","extra","3 months",yes,yes,2026-12-19
+"SanshTech","Canada","Calgary","https://sanshtech.ca/seo-calgary/",CAD,799,,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"SEO Web Marketing","Canada","Canada, city not shown","https://seowebmarketing.ca/pricing/",CAD,800,3000,yes,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"Think SEO","Canada","Vancouver","https://thinkprofits.com/seo-services",CAD,995,4995,no,"SEO","not stated","none, monthly",yes,yes,2026-12-19
+"MRC SEO Consulting","Canada","Calgary","https://calgaryseocompany.ca/",CAD,1000,3500,yes,"local SEO","not stated","no long contract",yes,yes,2026-12-19
+"NoxRank","Canada","Toronto","https://noxrank.ca/seo-pricing/",CAD,1000,2000,yes,"local SEO","not stated","3 months",no,yes,2026-12-19
+"Leonyx AI","Canada","Toronto","https://www.leonyx-ai.com/services/seo/packages",CAD,1000,,no,"SEO","not stated","3 months",yes,yes,2026-12-19
+"Redline Toronto","Canada","Toronto","https://redlinetoronto.ca/seo-cost-toronto",CAD,5000,10000,yes,"bundle with ads or web design","not stated","none, monthly",yes,no,2026-12-19
+"IT Live","Netherlands","Netherlands, city not shown","https://itlive.nl/seo-bureau/",EUR,149,599,no,"SEO","included","none, monthly",yes,yes,2026-12-19
+"Findori","Netherlands","Bilthoven","https://findori.agency/seo-uitbesteden/",EUR,349,1195,no,"SEO","extra","3 months",yes,yes,2026-12-19
+"Websucces Marketing","Netherlands","Amsterdam","https://websuccesmarketing.nl/seo-uitbesteden",EUR,475,875,no,"SEO","extra","12 months",yes,yes,2026-12-19
+"Wiggers Workflow","Netherlands","Rotterdam","https://wiggersworkflow.nl/seo-uitbesteden",EUR,499,649,no,"SEO","extra","3 months",yes,yes,2026-12-19
+"Rotterdam SEO","Netherlands","Rotterdam","https://www.rotterdamseo.nl/seo-pakketten/",EUR,570,1500,no,"SEO","extra","none, monthly",no,yes,2026-12-19
+"Bright Brands","Netherlands","Eindhoven","https://brightbrands.online/seo-uitbesteden",EUR,795,3295,no,"SEO","extra","12 months",yes,yes,2026-12-19
+"Searchlab","Netherlands","Amsterdam","https://searchlab.nl/de/preise",EUR,1500,,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"14Agency","Germany","Eurasburg","https://14agency.de/monatliches-seo",EUR,290,1000,yes,"SEO","extra","not stated",no,yes,2026-12-19
+"Hauptstadt Homepage","Germany","Berlin","https://www.hauptstadt-homepage.de/seo-pakete/",EUR,350,900,no,"SEO","extra","not stated",yes,yes,2026-12-19
+"SEOtt","Germany","Roßtal","https://seott.de/seo-fragen/was-kostet-eine-seo-agentur-im-monat/",EUR,495,1200,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"DTILE Marketing","Germany","Hamburg","https://dtile-marketing.de/seo-kosten/",EUR,549,,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"SEOagentur.de","Germany","Munich","https://www.seoagentur.de/",EUR,799,2999,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"NeuRank","Germany","Wuppertal","https://neurank.de/seo-agentur-hamburg/",EUR,890,2490,no,"SEO","not stated","none, monthly",no,yes,2026-12-19
+"SEO NW","Germany","Bertingen","https://www.seo-manager.info/service/seo-betreuung/",EUR,1500,16000,no,"SEO","extra","3 months",no,yes,2026-12-19
+"Swizzonic","Switzerland","Zurich","https://www.swizzonic.ch/seo-solutions/?lang=en",CHF,299,1499,no,"SEO","included","not stated",yes,yes,2026-12-19
+"SH Digital","Switzerland","Frauenfeld","https://www.sh-digital.ch/seo-agentur/",CHF,1000,5200,no,"bundle with ads or web design","extra","not stated",yes,no,2026-12-19
+"MIK Group","Switzerland","Zurich","https://www.mikgroup.ch/preise/",CHF,1250,3150,no,"SEO","extra","not stated",yes,yes,2026-12-19
+"toweb","Switzerland","Zurich","https://toweb.ch/leistungen/online-marketing/seo-agentur/",CHF,1490,3990,no,"SEO","extra","not stated",yes,yes,2026-12-19
+"Herold","Austria","Austria, city not shown","https://www.herold.at/ratgeber/suchmaschinenoptimierung-seo/laufende-seo-betreuung",EUR,90,375,no,"SEO","not stated","12 months",no,yes,2026-12-19
+"webhead","Austria","Vienna","https://webhead.at/leistungen/seo-agentur-wien/",EUR,390,1490,yes,"SEO","extra","6 months",yes,yes,2026-12-19
+"The Agency","France","Draguignan","https://the-agency.fr/tarifs-seo.html",EUR,299,999,no,"SEO","extra","3 months",yes,yes,2026-12-19
+"NEWP","France","France, city not shown","https://www.newp.fr/tarifs/",EUR,350,,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"SanCreate","Spain","Murcia","https://sancreate.es/presupuesto-seo/",EUR,350,550,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Milbrotes","Spain","Spain, city not shown","https://www.milbrotes.com/precios.html",EUR,490,1490,no,"SEO","extra","none, monthly",no,yes,2026-12-19
+"Gecko Studio","Spain","Ibiza","https://geckostudio.es/plan-seo/",EUR,495,990,no,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Northbound SEO","Sweden","Tierp","https://www.northboundseo.se/sokmotoroptimering/vad-kostar-seo/",SEK,6900,29900,yes,"SEO","extra","3 months",yes,yes,2026-12-19
+"Oppskalert","Norway","Oslo","https://oppskalert.no/blogg/hva-koster-seo",NOK,2990,,yes,"SEO","extra","none, monthly",yes,yes,2026-12-19
+"Vision Media","Norway","Oslo","https://visionmedia.no/tjenester/seo-priser",NOK,9900,24900,no,"SEO","not stated","not stated",no,yes,2026-12-19
+"Online Marketers","Denmark","Aabenraa","https://www.onlinemarketers.dk/seo-pris/",DKK,2495,15000,yes,"SEO","not stated","none, monthly",no,yes,2026-12-19

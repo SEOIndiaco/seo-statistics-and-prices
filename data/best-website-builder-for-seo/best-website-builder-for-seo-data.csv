@@ -1,0 +1,8 @@
+﻿Builder,Sites read,Median words,Median title length,Median HTML size (KB),No meta description %,No H1 with words %,Several H1 %,Hidden from search %,No canonical link %,Structured data %,Half or more pictures without alt %,"Pass Core Web Vitals on phones % (HTTP Archive, Nov 2026)"
+WordPress,3489,918,53,170,22,18,19,0.7,2,84,6,50.6
+Wix,467,340,50,750,18,28,26,5.8,0,97,0,82.2
+Squarespace,472,368,25,277,35,29,35,0,0,100,1,72.8
+Shopify,749,920,50,398,13,43,14,0,1,75,3,78.5
+Webflow,140,935,53,75,7,3,34,0,46,53,0,74.8
+Duda,150,696,53,188,8,7,24,0,4,74,6,85.7
+GoDaddy,122,341,32,123,26,5,27,0,48,33,56,82

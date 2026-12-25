@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this data, please cite the page of the data set on seoindia.co.
+type: dataset
+title: SEO statistics and prices
+authors:
+  - name: SEOIndia
+    website: https://seoindia.co/
+url: https://seoindia.co/
+license: CC-BY-4.0
+date-released: "2026-12-25"
+keywords:
+  - SEO
+  - website statistics
+  - SEO prices
+  - AI crawlers
+  - open data
