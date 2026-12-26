@@ -682,15 +682,15 @@
       }
     },
     {
-      "name": "seo-prices-by-country-2026-12-19-corrected-2",
-      "path": "data/seo-cost-by-country/seo-prices-by-country-2026-12-19-corrected-2.csv",
+      "name": "seo-prices-by-country-2026-12-19-corrected-3",
+      "path": "data/seo-cost-by-country/seo-prices-by-country-2026-12-19-corrected-3.csv",
       "title": "SEO prices by country: 128 published price lists, December 2026",
       "description": "One row per agency for 128 SEO agencies in 18 countries that print monthly prices: country, city, lowest and largest listed plan, currency, tax, minimum term and whether AI search is part of the plans.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 20016,
-      "hash": "sha256:5c51a48ba7132a50b1619f348fdafa1390f89c5eebf995e2a85c5a5a3cb2a1cd",
+      "bytes": 20036,
+      "hash": "sha256:0623824eccb12f650bd02043f25d082f553e54273dfc98d2cedc7ead6da1a1c8",
       "sources": [
         {
           "title": "SEO prices by country: 128 published price lists, December 2026",

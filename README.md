@@ -97,7 +97,7 @@ Method, charts and limits: https://seoindia.co/seo-cost-by-country/
 
 Files:
 
-- [`seo-prices-by-country-2026-12-19-corrected-2.csv`](data/seo-cost-by-country/seo-prices-by-country-2026-12-19-corrected-2.csv), 128 rows
+- [`seo-prices-by-country-2026-12-19-corrected-3.csv`](data/seo-cost-by-country/seo-prices-by-country-2026-12-19-corrected-3.csv), 128 rows
 
 ### Monthly SEO prices by industry, December 2026
 
