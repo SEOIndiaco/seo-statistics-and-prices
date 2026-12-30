@@ -1,6 +1,6 @@
 # SEO statistics and prices
 
-This collection holds 7 data sets about business websites and SEO prices, counted by [SEOIndia](https://seoindia.co/). The website counts come from a program that opens pages and reads what the server sends. The prices are the ones that sellers print on their own pages. They were collected and checked with AI models. How each count was made, and what it cannot show, stands on its page.
+This collection holds 11 data sets about business websites and SEO prices, counted by [SEOIndia](https://seoindia.co/). The website counts come from a program that opens pages and reads what the server sends. The prices are the ones that sellers print on their own pages. They were collected and checked with AI models. How each count was made, and what it cannot show, stands on its page.
 
 Everything here is also on our website, next to the method and the charts. This collection is a copy that is easier to download, compare and cite.
 
@@ -9,16 +9,20 @@ Everything here is also on our website, next to the method and the charts. This 
 - [Local business websites in 37 cities and 11 countries, December 2026](#local-business-websites-in-37-cities-and-11-countries-december-2026)
 - [Local business websites in 13 Indian cities, December 2026](#local-business-websites-in-13-indian-cities-december-2026)
 - [Website builders and SEO basics, December 2026](#website-builders-and-seo-basics-december-2026)
+- [Alt text on business home pages, December 2026](#alt-text-on-business-home-pages-december-2026)
+- [Title tag length on business home pages, December 2026](#title-tag-length-on-business-home-pages-december-2026)
 
 **AI crawlers and llms.txt**
 
 - [AI crawlers in the robots.txt files of 6,029 companies in ten countries, December 2026](#ai-crawlers-in-the-robotstxt-files-of-6029-companies-in-ten-countries-december-2026)
+- [llms.txt on business websites, December 2026](#llmstxt-on-business-websites-december-2026)
 
 **Prices of SEO**
 
 - [SEO prices by country: 128 published price lists, December 2026](#seo-prices-by-country-128-published-price-lists-december-2026)
 - [Monthly SEO prices by industry, December 2026](#monthly-seo-prices-by-industry-december-2026)
 - [SEO prices in India: 58 published price lists, December 2026](#seo-prices-in-india-58-published-price-lists-december-2026)
+- [Published prices of one-time SEO audits, December 2026](#published-prices-of-one-time-seo-audits-december-2026)
 
 ## What business websites get right and wrong
 
@@ -63,7 +67,32 @@ Method, charts and limits: https://seoindia.co/best-website-builder-for-seo/
 
 Files:
 
-- [`best-website-builder-for-seo-data.csv`](data/best-website-builder-for-seo/best-website-builder-for-seo-data.csv), 7 rows
+- [`best-website-builder-for-seo-v2-data.csv`](data/best-website-builder-for-seo/best-website-builder-for-seo-v2-data.csv), 7 rows
+
+### Alt text on business home pages, December 2026
+
+Shares of 1,476 business home pages with alt text faults, by website builder, trade and country: nameless picture links, file names, missing alt, generic words, and pages where no picture is described.
+
+- 28% of 1,476 business home pages with pictures have at least one picture link with no name (December 2026). To a person who uses a screen reader, such a link may not say where it goes.
+
+Method, charts and limits: https://seoindia.co/alt-text/
+
+Files:
+
+- [`alt-text-data.csv`](data/alt-text/alt-text-data.csv), 19 rows
+
+### Title tag length on business home pages, December 2026
+
+Title length and whether the title names the trade and the city, for 4,757 home pages of local businesses in ten trades, drawn from a study of 7,985 business home pages.
+
+- Of 854 titles with 60 characters or fewer, only 3 were wider than 600 pixels.
+- 31% of the longer titles still fit.
+
+Method, charts and limits: https://seoindia.co/title-tag-length/
+
+Files:
+
+- [`title-tag-length-data.csv`](data/title-tag-length/title-tag-length-data.csv), 15 rows
 
 ## AI crawlers and llms.txt
 
@@ -82,6 +111,18 @@ Files:
 - [`ai-crawlers-robots-txt-by-crawler-2026-12-19.csv`](data/ai-crawlers-robots-txt-statistics/ai-crawlers-robots-txt-by-crawler-2026-12-19.csv), 15 rows
 - [`ai-crawlers-robots-txt-by-country-2026-12-19.csv`](data/ai-crawlers-robots-txt-statistics/ai-crawlers-robots-txt-by-country-2026-12-19.csv), 11 rows
 - [`ai-crawlers-robots-txt-by-type-2026-12-19.csv`](data/ai-crawlers-robots-txt-statistics/ai-crawlers-robots-txt-by-type-2026-12-19.csv), 7 rows
+
+### llms.txt on business websites, December 2026
+
+How many of 7,985 business websites answer at /llms.txt with a real file, by website builder, kind of business and country, and which tool made the files.
+
+- 33% of 7,985 business websites answer at /llms.txt with a real file. On Wix, Shopify, Duda and GoDaddy it is 90%, because the builder makes it. On all other sites it is 20%.
+
+Method, charts and limits: https://seoindia.co/llms-txt/
+
+Files:
+
+- [`llms-txt-data.csv`](data/llms-txt/llms-txt-data.csv), 40 rows
 
 ## Prices of SEO
 
@@ -103,7 +144,7 @@ Files:
 
 220 monthly starting prices that 157 SEO agencies print for one of 19 industries: agency, place, source page, currency, lowest monthly price, the same in US dollars, and the contract where it was noted.
 
-- Middle starting price for dentists: $500 a month. For law firms $1,039, for software companies $4,600, for large companies $12,000.
+- Median starting price for dentists: $500 a month. For law firms $1,039, for software companies $4,600, for large companies $12,000.
 - 94 of 179 offers run from month to month.
 
 Method, charts and limits: https://seoindia.co/seo-cost-by-industry/
@@ -124,6 +165,18 @@ Method, charts and limits: https://seoindia.co/seo-cost-in-india/
 Files:
 
 - [`seo-prices-india-2026-12-18-corrected.csv`](data/seo-cost-in-india/seo-prices-india-2026-12-18-corrected.csv), 58 rows
+
+### Published prices of one-time SEO audits, December 2026
+
+Lowest and highest published price of a paid one-time SEO audit from 83 agencies and consultants, with currency, tax note, credit against later work, whether the page offers something free and the address of each page.
+
+- $569 is the median lowest price of a paid one-time SEO audit among 83 published prices. Half of the providers start between $299 and $999.
+
+Method, charts and limits: https://seoindia.co/seo-audit-cost/
+
+Files:
+
+- [`seo-audit-cost-data.csv`](data/seo-audit-cost/seo-audit-cost-data.csv), 83 rows
 
 ## Before you use a number
 

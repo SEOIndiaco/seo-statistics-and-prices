@@ -884,8 +884,8 @@
       }
     },
     {
-      "name": "best-website-builder-for-seo-data",
-      "path": "data/best-website-builder-for-seo/best-website-builder-for-seo-data.csv",
+      "name": "best-website-builder-for-seo-v2-data",
+      "path": "data/best-website-builder-for-seo/best-website-builder-for-seo-v2-data.csv",
       "title": "Website builders and SEO basics, December 2026",
       "description": "Counts and shares for 5,589 home pages of business websites on seven website builders: words, title length, missing description, missing H1, hidden from search, missing canonical link, structured data, pictures without alt, and the share that passes Core Web Vitals on phones.",
       "format": "csv",
@@ -953,6 +953,226 @@
           {
             "name": "Pass Core Web Vitals on phones % (HTTP Archive, Nov 2026)",
             "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "llms-txt-data",
+      "path": "data/llms-txt/llms-txt-data.csv",
+      "title": "llms.txt on business websites, December 2026",
+      "description": "How many of 7,985 business websites answer at /llms.txt with a real file, by website builder, kind of business and country, and which tool made the files.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1623,
+      "hash": "sha256:b8da9d7964b50a9154f21398eec1f868378e57102eeb00c27ba8a865264c2734",
+      "sources": [
+        {
+          "title": "llms.txt on business websites, December 2026",
+          "path": "https://seoindia.co/llms-txt/"
+        }
+      ],
+      "rows": 40,
+      "schema": {
+        "fields": [
+          {
+            "name": "Group",
+            "type": "string"
+          },
+          {
+            "name": "Name",
+            "type": "string"
+          },
+          {
+            "name": "Count",
+            "type": "integer"
+          },
+          {
+            "name": "With llms.txt",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "alt-text-data",
+      "path": "data/alt-text/alt-text-data.csv",
+      "title": "Alt text on business home pages, December 2026",
+      "description": "Shares of 1,476 business home pages with alt text faults, by website builder, trade and country: nameless picture links, file names, missing alt, generic words, and pages where no picture is described.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 1020,
+      "hash": "sha256:2ad8cf8c0b2637ca5e598196e7d2ec8d7883c2bc98c58f0d44197828c8898357",
+      "sources": [
+        {
+          "title": "Alt text on business home pages, December 2026",
+          "path": "https://seoindia.co/alt-text/"
+        }
+      ],
+      "rows": 19,
+      "schema": {
+        "fields": [
+          {
+            "name": "Kind of group",
+            "type": "string"
+          },
+          {
+            "name": "Group",
+            "type": "string"
+          },
+          {
+            "name": "Home pages with pictures",
+            "type": "integer"
+          },
+          {
+            "name": "At least one clear fault %",
+            "type": "integer"
+          },
+          {
+            "name": "Nameless picture link %",
+            "type": "integer"
+          },
+          {
+            "name": "File name as alt %",
+            "type": "integer"
+          },
+          {
+            "name": "Picture with no alt %",
+            "type": "integer"
+          },
+          {
+            "name": "Generic word as alt %",
+            "type": "integer"
+          },
+          {
+            "name": "No picture described %",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "seo-audit-cost-data",
+      "path": "data/seo-audit-cost/seo-audit-cost-data.csv",
+      "title": "Published prices of one-time SEO audits, December 2026",
+      "description": "Lowest and highest published price of a paid one-time SEO audit from 83 agencies and consultants, with currency, tax note, credit against later work, whether the page offers something free and the address of each page.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 10082,
+      "hash": "sha256:a3ec90e68dfbcd5bb2f0a34b419e4c5a88899bb91ccbb0e992320bfc6ecb1b71",
+      "sources": [
+        {
+          "title": "Published prices of one-time SEO audits, December 2026",
+          "path": "https://seoindia.co/seo-audit-cost/"
+        }
+      ],
+      "rows": 83,
+      "schema": {
+        "fields": [
+          {
+            "name": "Provider",
+            "type": "string"
+          },
+          {
+            "name": "Currency group",
+            "type": "string"
+          },
+          {
+            "name": "Page",
+            "type": "string"
+          },
+          {
+            "name": "Date read",
+            "type": "date"
+          },
+          {
+            "name": "Currency",
+            "type": "string"
+          },
+          {
+            "name": "Lowest",
+            "type": "number"
+          },
+          {
+            "name": "Highest",
+            "type": "integer"
+          },
+          {
+            "name": "Lowest in US dollars",
+            "type": "integer"
+          },
+          {
+            "name": "Tax",
+            "type": "string"
+          },
+          {
+            "name": "Fee taken off later work",
+            "type": "string"
+          },
+          {
+            "name": "Something free on the page",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "title-tag-length-data",
+      "path": "data/title-tag-length/title-tag-length-data.csv",
+      "title": "Title tag length on business home pages, December 2026",
+      "description": "Title length and whether the title names the trade and the city, for 4,757 home pages of local businesses in ten trades, drawn from a study of 7,985 business home pages.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 725,
+      "hash": "sha256:87ce1198c386e70a6c9638e5a100e5ca72e632e48ee818d223331cf97841a68a",
+      "sources": [
+        {
+          "title": "Title tag length on business home pages, December 2026",
+          "path": "https://seoindia.co/title-tag-length/"
+        }
+      ],
+      "rows": 15,
+      "schema": {
+        "fields": [
+          {
+            "name": "Group",
+            "type": "string"
+          },
+          {
+            "name": "Sites",
+            "type": "integer"
+          },
+          {
+            "name": "Median title characters",
+            "type": "integer"
+          },
+          {
+            "name": "Over 60 characters %",
+            "type": "integer"
+          },
+          {
+            "name": "Under 20 characters %",
+            "type": "integer"
+          },
+          {
+            "name": "Title names the trade %",
+            "type": "integer"
+          },
+          {
+            "name": "Title names the city %",
+            "type": "integer"
+          },
+          {
+            "name": "Title names neither %",
+            "type": "integer"
           }
         ]
       }

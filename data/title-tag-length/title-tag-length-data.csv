@@ -1,0 +1,16 @@
+﻿Group,Sites,Median title characters,Over 60 characters %,Under 20 characters %,Title names the trade %,Title names the city %,Title names neither %
+Dentists,987,53,26,5,95,49,4
+Clinics and doctors,851,52,30,8,73,42,17
+Law firms,870,54,30,8,87,44,12
+Home trades,652,56,34,8,77,49,17
+Accountants,248,50,27,11,79,31,20
+Financial advisers,75,55,35,5,89,29,8
+Hotels,265,54,28,8,85,57,10
+Restaurants,254,41,18,24,69,35,24
+Gyms and studios,286,46,21,13,83,45,13
+Salons and spas,269,45,22,21,85,41,13
+All ten trades,4757,53,28,10,83,45,13
+"Ten trades, United States",1947,54,32,8,83,52,11
+"Ten trades, United Kingdom",1000,51,25,11,80,34,17
+"Ten trades, Canada",900,53,28,10,84,51,13
+"Ten trades, Australia",910,51,24,10,84,35,12

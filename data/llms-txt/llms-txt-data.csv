@@ -1,0 +1,41 @@
+﻿Group,Name,Count,With llms.txt,Share %
+All,All websites,7985,2659,33
+Builder,Wix,467,437,94
+Builder,Shopify,749,692,92
+Builder,Duda,150,131,87
+Builder,GoDaddy,122,82,67
+Builder,Next.js,249,78,31
+Builder,WordPress,3489,858,25
+Builder,HubSpot,74,17,23
+Builder,Webflow,140,30,21
+Builder,Squarespace,472,16,3
+Kind of business,Shops,1473,793,54
+Kind of business,Salons,269,92,34
+Kind of business,Dentists,987,314,32
+Kind of business,Law firms,870,281,32
+Kind of business,Home trades,652,207,32
+Kind of business,Manufacturers and suppliers,740,215,29
+Kind of business,Gyms,286,83,29
+Kind of business,Estate agents,163,44,27
+Kind of business,Recruiters,124,33,27
+Kind of business,Medical clinics,851,219,26
+Kind of business,Accountants and advisers,440,111,25
+Kind of business,Hotels,265,65,25
+Kind of business,Travel firms,165,39,24
+Kind of business,Restaurants,254,59,23
+Kind of business,Insurers,178,40,22
+Country,United States,3277,1160,35
+Country,United Kingdom,1686,464,28
+Country,Canada,1403,523,37
+Country,Australia,1360,451,33
+Made by (share of files),"Shopify, by itself",2659,657,25
+Made by (share of files),"Wix, by itself",2659,431,16
+Made by (share of files),Yoast SEO plugin,2659,267,10
+Made by (share of files),"Duda, by itself",2659,132,5
+Made by (share of files),Rank Math plugin,2659,101,4
+Made by (share of files),All in One SEO plugin,2659,85,3
+Made by (share of files),"GoDaddy, by itself",2659,82,3
+Made by (share of files),A WooCommerce block,2659,43,2
+Made by (share of files),Hostinger plugin,2659,32,1
+Made by (share of files),Other tools,2659,24,1
+Made by (share of files),No tool named,2659,805,30
