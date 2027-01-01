@@ -1,0 +1,12 @@
+﻿Property,Status on Google’s page,Pages with the property filled,Pages counted,Share %
+name,Required,1386,1390,100
+address,Required,1310,1390,94
+address.streetAddress,Part of address,1148,1390,83
+telephone,Recommended,1124,1390,81
+url,Recommended,1222,1390,88
+openingHoursSpecification,Recommended,567,1390,41
+geo,Recommended,616,1390,44
+priceRange,Recommended,553,1390,40
+image,Not on this list,1120,1390,81
+sameAs,From the Organization page,727,1390,52
+areaServed,Not on this list,459,1390,33

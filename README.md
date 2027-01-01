@@ -1,6 +1,6 @@
 # SEO statistics and prices
 
-This collection holds 11 data sets about business websites and SEO prices, counted by [SEOIndia](https://seoindia.co/). The website counts come from a program that opens pages and reads what the server sends. The prices are the ones that sellers print on their own pages. They were collected and checked with AI models. How each count was made, and what it cannot show, stands on its page.
+This collection holds 14 data sets about business websites and SEO prices, counted by [SEOIndia](https://seoindia.co/). The website counts come from a program that opens pages and reads what the server sends. The prices are the ones that sellers print on their own pages. They were collected and checked with AI models. How each count was made, and what it cannot show, stands on its page.
 
 Everything here is also on our website, next to the method and the charts. This collection is a copy that is easier to download, compare and cite.
 
@@ -11,6 +11,8 @@ Everything here is also on our website, next to the method and the charts. This 
 - [Website builders and SEO basics, December 2026](#website-builders-and-seo-basics-december-2026)
 - [Alt text on business home pages, December 2026](#alt-text-on-business-home-pages-december-2026)
 - [Title tag length on business home pages, December 2026](#title-tag-length-on-business-home-pages-december-2026)
+- [Local business schema on live home pages, December 2026](#local-business-schema-on-live-home-pages-december-2026)
+- [SEO statistics counted by SEOIndia, December 2026](#seo-statistics-counted-by-seoindia-december-2026)
 
 **AI crawlers and llms.txt**
 
@@ -23,6 +25,7 @@ Everything here is also on our website, next to the method and the charts. This 
 - [Monthly SEO prices by industry, December 2026](#monthly-seo-prices-by-industry-december-2026)
 - [SEO prices in India: 58 published price lists, December 2026](#seo-prices-in-india-58-published-price-lists-december-2026)
 - [Published prices of one-time SEO audits, December 2026](#published-prices-of-one-time-seo-audits-december-2026)
+- [White label SEO price lists, December 2026](#white-label-seo-price-lists-december-2026)
 
 ## What business websites get right and wrong
 
@@ -79,7 +82,7 @@ Method, charts and limits: https://seoindia.co/alt-text/
 
 Files:
 
-- [`alt-text-data.csv`](data/alt-text/alt-text-data.csv), 19 rows
+- [`alt-text-v2-data.csv`](data/alt-text/alt-text-v2-data.csv), 19 rows
 
 ### Title tag length on business home pages, December 2026
 
@@ -92,7 +95,32 @@ Method, charts and limits: https://seoindia.co/title-tag-length/
 
 Files:
 
-- [`title-tag-length-data.csv`](data/title-tag-length/title-tag-length-data.csv), 15 rows
+- [`title-tag-length-v2-data.csv`](data/title-tag-length/title-tag-length-v2-data.csv), 15 rows
+
+### Local business schema on live home pages, December 2026
+
+How often each property is filled in the local business structured data of 1,390 live business home pages.
+
+- 33% of 1,390 blocks of local business schema have all of these filled in: name, street, phone, opening hours, coordinates and web address.
+- 94% have the name and the address, the two properties that Google requires.
+
+Method, charts and limits: https://seoindia.co/local-business-schema/
+
+Files:
+
+- [`local-business-schema-v2-data.csv`](data/local-business-schema/local-business-schema-v2-data.csv), 11 rows
+
+### SEO statistics counted by SEOIndia, December 2026
+
+60 figures on business websites, robots.txt files and SEO prices, each with its value, the base it was counted on and the page to cite.
+
+- 19.4% of 7,985 business home pages we read have no meta description, and 22.4% have no main heading made of words. Both take minutes to fix.
+
+Method, charts and limits: https://seoindia.co/seo-statistics/
+
+Files:
+
+- [`seo-statistics-data.csv`](data/seo-statistics/seo-statistics-data.csv), 60 rows
 
 ## AI crawlers and llms.txt
 
@@ -122,13 +150,13 @@ Method, charts and limits: https://seoindia.co/llms-txt/
 
 Files:
 
-- [`llms-txt-data.csv`](data/llms-txt/llms-txt-data.csv), 40 rows
+- [`llms-txt-v2-data.csv`](data/llms-txt/llms-txt-v2-data.csv), 40 rows
 
 ## Prices of SEO
 
 ### SEO prices by country: 128 published price lists, December 2026
 
-One row per agency for 128 SEO agencies in 18 countries that print monthly prices: country, city, lowest and largest listed plan, currency, tax, minimum term and whether AI search is part of the plans.
+One row per agency for 128 SEO agencies in 18 countries that publish monthly prices: country, city, lowest and largest listed plan, currency, tax, minimum term and whether AI search is part of the plans.
 
 - Typical starting price in the United States: $1,500 a month (20 price lists).
 - In the United Kingdom it was £970 (16 price lists), in Australia A$1,500 (17 price lists).
@@ -155,7 +183,7 @@ Files:
 
 ### SEO prices in India: 58 published price lists, December 2026
 
-One row per company for 58 SEO companies in India that publish monthly prices: lowest and largest listed plan, number of plans, keywords in the first plan, GST and commitment. 53 price in rupees and 5 in US dollars.
+One row per company for 58 SEO companies in India that publish monthly prices: lowest and largest listed plan, number of plans, keywords in the entry plan, GST and commitment. 53 price in rupees and 5 in US dollars.
 
 - The most common starting price is ₹15,000 a month. 53 of the 58 companies price in rupees.
 - The middle half of the cheapest plans lies between ₹8,000 and ₹18,000.
@@ -177,6 +205,18 @@ Method, charts and limits: https://seoindia.co/seo-audit-cost/
 Files:
 
 - [`seo-audit-cost-data.csv`](data/seo-audit-cost/seo-audit-cost-data.csv), 83 rows
+
+### White label SEO price lists, December 2026
+
+Lowest and highest monthly price, contents of the lowest plan, set-up fee, contract and suggested client price on 45 public price lists for white label and reseller SEO, each with the address of the page.
+
+- 2 of 45 price lists give a total number of work hours for the lowest plan. Only 11 say how many links it includes.
+
+Method, charts and limits: https://seoindia.co/white-label-seo-pricing/
+
+Files:
+
+- [`white-label-seo-pricing-data.csv`](data/white-label-seo-pricing/white-label-seo-pricing-data.csv), 45 rows
 
 ## Before you use a number
 

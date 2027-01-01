@@ -685,7 +685,7 @@
       "name": "seo-prices-by-country-2026-12-19-corrected-3",
       "path": "data/seo-cost-by-country/seo-prices-by-country-2026-12-19-corrected-3.csv",
       "title": "SEO prices by country: 128 published price lists, December 2026",
-      "description": "One row per agency for 128 SEO agencies in 18 countries that print monthly prices: country, city, lowest and largest listed plan, currency, tax, minimum term and whether AI search is part of the plans.",
+      "description": "One row per agency for 128 SEO agencies in 18 countries that publish monthly prices: country, city, lowest and largest listed plan, currency, tax, minimum term and whether AI search is part of the plans.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -821,7 +821,7 @@
       "name": "seo-prices-india-2026-12-18-corrected",
       "path": "data/seo-cost-in-india/seo-prices-india-2026-12-18-corrected.csv",
       "title": "SEO prices in India: 58 published price lists, December 2026",
-      "description": "One row per company for 58 SEO companies in India that publish monthly prices: lowest and largest listed plan, number of plans, keywords in the first plan, GST and commitment. 53 price in rupees and 5 in US dollars.",
+      "description": "One row per company for 58 SEO companies in India that publish monthly prices: lowest and largest listed plan, number of plans, keywords in the entry plan, GST and commitment. 53 price in rupees and 5 in US dollars.",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
@@ -958,8 +958,8 @@
       }
     },
     {
-      "name": "llms-txt-data",
-      "path": "data/llms-txt/llms-txt-data.csv",
+      "name": "llms-txt-v2-data",
+      "path": "data/llms-txt/llms-txt-v2-data.csv",
       "title": "llms.txt on business websites, December 2026",
       "description": "How many of 7,985 business websites answer at /llms.txt with a real file, by website builder, kind of business and country, and which tool made the files.",
       "format": "csv",
@@ -1000,8 +1000,8 @@
       }
     },
     {
-      "name": "alt-text-data",
-      "path": "data/alt-text/alt-text-data.csv",
+      "name": "alt-text-v2-data",
+      "path": "data/alt-text/alt-text-v2-data.csv",
       "title": "Alt text on business home pages, December 2026",
       "description": "Shares of 1,476 business home pages with alt text faults, by website builder, trade and country: nameless picture links, file names, missing alt, generic words, and pages where no picture is described.",
       "format": "csv",
@@ -1124,8 +1124,8 @@
       }
     },
     {
-      "name": "title-tag-length-data",
-      "path": "data/title-tag-length/title-tag-length-data.csv",
+      "name": "title-tag-length-v2-data",
+      "path": "data/title-tag-length/title-tag-length-v2-data.csv",
       "title": "Title tag length on business home pages, December 2026",
       "description": "Title length and whether the title names the trade and the city, for 4,757 home pages of local businesses in ten trades, drawn from a study of 7,985 business home pages.",
       "format": "csv",
@@ -1173,6 +1173,172 @@
           {
             "name": "Title names neither %",
             "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "white-label-seo-pricing-data",
+      "path": "data/white-label-seo-pricing/white-label-seo-pricing-data.csv",
+      "title": "White label SEO price lists, December 2026",
+      "description": "Lowest and highest monthly price, contents of the lowest plan, set-up fee, contract and suggested client price on 45 public price lists for white label and reseller SEO, each with the address of the page.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 6080,
+      "hash": "sha256:17ed9ac4ecee29c64b95a6a974693d920e39011512d07a54381142a2f2284f5f",
+      "sources": [
+        {
+          "title": "White label SEO price lists, December 2026",
+          "path": "https://seoindia.co/white-label-seo-pricing/"
+        }
+      ],
+      "rows": 45,
+      "schema": {
+        "fields": [
+          {
+            "name": "Provider",
+            "type": "string"
+          },
+          {
+            "name": "Country as stated",
+            "type": "string"
+          },
+          {
+            "name": "Page",
+            "type": "string"
+          },
+          {
+            "name": "Date read",
+            "type": "date"
+          },
+          {
+            "name": "Currency",
+            "type": "string"
+          },
+          {
+            "name": "Lowest a month",
+            "type": "integer"
+          },
+          {
+            "name": "Highest a month",
+            "type": "integer"
+          },
+          {
+            "name": "Lowest in US dollars",
+            "type": "integer"
+          },
+          {
+            "name": "Links",
+            "type": "integer"
+          },
+          {
+            "name": "Articles",
+            "type": "integer"
+          },
+          {
+            "name": "Pages",
+            "type": "integer"
+          },
+          {
+            "name": "Keywords",
+            "type": "integer"
+          },
+          {
+            "name": "Hours stated (may be part of the work)",
+            "type": "number"
+          },
+          {
+            "name": "Set-up fee",
+            "type": "string"
+          },
+          {
+            "name": "Contract",
+            "type": "string"
+          },
+          {
+            "name": "Client price shown",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "local-business-schema-v2-data",
+      "path": "data/local-business-schema/local-business-schema-v2-data.csv",
+      "title": "Local business schema on live home pages, December 2026",
+      "description": "How often each property is filled in the local business structured data of 1,390 live business home pages.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 499,
+      "hash": "sha256:8241150275a4c6f716f90cc6f974295db022bde40ca982e69ea3af34f84f9918",
+      "sources": [
+        {
+          "title": "Local business schema on live home pages, December 2026",
+          "path": "https://seoindia.co/local-business-schema/"
+        }
+      ],
+      "rows": 11,
+      "schema": {
+        "fields": [
+          {
+            "name": "Property",
+            "type": "string"
+          },
+          {
+            "name": "Status on Google’s page",
+            "type": "string"
+          },
+          {
+            "name": "Pages with the property filled",
+            "type": "integer"
+          },
+          {
+            "name": "Pages counted",
+            "type": "integer"
+          },
+          {
+            "name": "Share %",
+            "type": "integer"
+          }
+        ]
+      }
+    },
+    {
+      "name": "seo-statistics-data",
+      "path": "data/seo-statistics/seo-statistics-data.csv",
+      "title": "SEO statistics counted by SEOIndia, December 2026",
+      "description": "60 figures on business websites, robots.txt files and SEO prices, each with its value, the base it was counted on and the page to cite.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 6598,
+      "hash": "sha256:94551f0b66fa036fc72bee7e68efbce0143ab753b547bbacf3ef4c53b80ba5c2",
+      "sources": [
+        {
+          "title": "SEO statistics counted by SEOIndia, December 2026",
+          "path": "https://seoindia.co/seo-statistics/"
+        }
+      ],
+      "rows": 60,
+      "schema": {
+        "fields": [
+          {
+            "name": "Figure",
+            "type": "string"
+          },
+          {
+            "name": "Value",
+            "type": "string"
+          },
+          {
+            "name": "Counted on",
+            "type": "string"
+          },
+          {
+            "name": "Page to cite",
+            "type": "string"
           }
         ]
       }
