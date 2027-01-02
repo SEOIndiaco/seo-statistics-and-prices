@@ -1342,6 +1342,64 @@
           }
         ]
       }
+    },
+    {
+      "name": "why-is-my-website-not-on-google-data",
+      "path": "data/why-is-my-website-not-on-google/why-is-my-website-not-on-google-data.csv",
+      "title": "Why business websites cannot show up on Google, December 2026",
+      "description": "Share of 9,222 business addresses that work, are out of order or are hidden from search engines by a setting, by country.",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 407,
+      "hash": "sha256:a66ed1e603e89f34794595f5acfaf10c21d852e0a4647f422e24320f7dc932eb",
+      "sources": [
+        {
+          "title": "Why business websites cannot show up on Google, December 2026",
+          "path": "https://seoindia.co/why-is-my-website-not-on-google/"
+        }
+      ],
+      "rows": 5,
+      "schema": {
+        "fields": [
+          {
+            "name": "Group",
+            "type": "string"
+          },
+          {
+            "name": "Addresses",
+            "type": "integer"
+          },
+          {
+            "name": "Works and open %",
+            "type": "number"
+          },
+          {
+            "name": "Domain leads nowhere %",
+            "type": "number"
+          },
+          {
+            "name": "No answer or error %",
+            "type": "number"
+          },
+          {
+            "name": "Parked, for sale or unfinished %",
+            "type": "number"
+          },
+          {
+            "name": "Taken over by strangers %",
+            "type": "number"
+          },
+          {
+            "name": "Certificate fault %",
+            "type": "number"
+          },
+          {
+            "name": "Hidden by noindex or robots.txt %",
+            "type": "number"
+          }
+        ]
+      }
     }
   ]
 }

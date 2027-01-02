@@ -1,6 +1,6 @@
 # SEO statistics and prices
 
-This collection holds 14 data sets about business websites and SEO prices, counted by [SEOIndia](https://seoindia.co/). The website counts come from a program that opens pages and reads what the server sends. The prices are the ones that sellers print on their own pages. They were collected and checked with AI models. How each count was made, and what it cannot show, stands on its page.
+This collection holds 15 data sets about business websites and SEO prices, counted by [SEOIndia](https://seoindia.co/). The website counts come from a program that opens pages and reads what the server sends. The prices are the ones that sellers print on their own pages. They were collected and checked with AI models. How each count was made, and what it cannot show, stands on its page.
 
 Everything here is also on our website, next to the method and the charts. This collection is a copy that is easier to download, compare and cite.
 
@@ -13,6 +13,7 @@ Everything here is also on our website, next to the method and the charts. This 
 - [Title tag length on business home pages, December 2026](#title-tag-length-on-business-home-pages-december-2026)
 - [Local business schema on live home pages, December 2026](#local-business-schema-on-live-home-pages-december-2026)
 - [SEO statistics counted by SEOIndia, December 2026](#seo-statistics-counted-by-seoindia-december-2026)
+- [Why business websites cannot show up on Google, December 2026](#why-business-websites-cannot-show-up-on-google-december-2026)
 
 **AI crawlers and llms.txt**
 
@@ -121,6 +122,18 @@ Method, charts and limits: https://seoindia.co/seo-statistics/
 Files:
 
 - [`seo-statistics-data.csv`](data/seo-statistics/seo-statistics-data.csv), 60 rows
+
+### Why business websites cannot show up on Google, December 2026
+
+Share of 9,222 business addresses that work, are out of order or are hidden from search engines by a setting, by country.
+
+- 1 in 68 business websites that answer tells Google to stay away: 120 of 8,162 in December 2026. We read the 65 home pages with a noindex rule. 54 of them belonged to finished websites of real businesses.
+
+Method, charts and limits: https://seoindia.co/why-is-my-website-not-on-google/
+
+Files:
+
+- [`why-is-my-website-not-on-google-data.csv`](data/why-is-my-website-not-on-google/why-is-my-website-not-on-google-data.csv), 5 rows
 
 ## AI crawlers and llms.txt
 
